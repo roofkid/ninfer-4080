@@ -1,3 +1,10 @@
+# This repository is archived. 
+
+**You can just use these awesome projects instead to get good performance on 4080s:
+- https://github.com/iamwavecut/ninfer-all
+- https://github.com/KurrynDev13/Basalt-Ada
+**
+
 # NInfer-4080
 
 **Qwen3.8-27B and SenseNova-Loop-9B on a single 16 GB RTX 4080, with long context, vision, and
